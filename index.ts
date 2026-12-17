@@ -212,3 +212,36 @@ let userOne : UserDetails | AccountDetails = {
 
 const itemOne : (number | string)[] = [1,2,3,'hello']  
 console.log(itemOne)
+
+//Literal Types
+let newColor : 'red' | 'crimson' | 'blue';
+newColor = "red";    // Valid
+//newColor = "yellow"    //Invalid
+console.log(newColor);
+
+let isTrue : true | false;
+isTrue = true;
+console.log(isTrue);
+
+// Tuples
+let myTuple : [number , string] 
+myTuple = [2 , "Hello World"]
+console.log(myTuple);
+
+const products : (number | string)[] = ['item 1' , 12];
+console.log(products)
+
+const games : [string , number , boolean] = [ "Game1", 2 , true ];
+console.log(games);
+
+//Enums 
+enum WeatherConditions {
+    Sunny = "sunny",
+    Cloudy = "cloudy",
+    Rainy = "rainy",
+    Snowy = "snowy"
+}
+// console.log(WeatherConditions);
+
+const currentWeather = WeatherConditions.Snowy;
+console.log(`The current weather is ${currentWeather}.`)
