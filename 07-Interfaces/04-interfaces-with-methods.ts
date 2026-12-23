@@ -61,7 +61,7 @@ interface MovieGenra extends MovieDetails {
 }
 
 const movie1: MovieGenra = {
-    name: 'Doomsday',
+    name: 'Endgame',
     genra: 'Action',
     ratings: 8.9,
     printMovieInfo(name: string, price: number, ratings: number): string | number {
