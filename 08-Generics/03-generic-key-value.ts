@@ -1,5 +1,4 @@
 // Generic Key-Value Function
-
 function getRandomKeyValuePair<T>(obj: { [key: string]: T }): {
     key: string;
     value: T;
@@ -18,7 +17,6 @@ const stringObj = { a: 'apple', b: 'banana', c: 'cherry' };
 
 const res = getRandomKeyValuePair<string>(stringObj);
 console.log(res);
-
 
 // Number Object
 const numberObj = { one: 1, two: 2, three: 3 };
