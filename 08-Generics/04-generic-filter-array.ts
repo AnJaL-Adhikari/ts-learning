@@ -1,4 +1,3 @@
-
 // Generic Array Filter Function
 function filterArray<T>(
     array: T[],
