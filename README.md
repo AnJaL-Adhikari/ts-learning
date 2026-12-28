@@ -6,21 +6,20 @@ A collection of my TypeScript practice files and code examples as I learn TypeSc
 
 Basic Types & Functions
 
-Objects & Type Aliases
+Arrays & Type Aliases
+
+Objects & Classes
 
 Interfaces
 
 Generics
 
-Express.js
 
 🛠️ Tech Stack
 
 TypeScript
 
 Node.js
-
-Express.js
 
 🎯 Goal
 
